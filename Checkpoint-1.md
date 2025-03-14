@@ -32,4 +32,4 @@ Room 2 has 2 parts. The segments:
 * A brick wall.
 
 ### Room 3
-Room 3 is a break point full of pyramidal crystals. It has 1 part.
+Room 3 is a narrow break point full of star-shaped crystals, one at a time per segment. It has 1 part.
