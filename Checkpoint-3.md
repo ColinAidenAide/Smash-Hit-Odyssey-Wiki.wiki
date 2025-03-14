@@ -1,5 +1,5 @@
-Theme: Decagon Force
-Stages: 3
+* Theme: Decagon Force
+* Stages: 3
 
 All stages have one part.
 
