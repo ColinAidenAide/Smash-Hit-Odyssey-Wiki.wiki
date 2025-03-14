@@ -54,3 +54,13 @@ The checkpoints in the game.
 * Checkpoint 51: Checkpoint 2 (Logan Update)
 * Checkpoint 52: Custom Hit Unlock All Checkpoint
 * Checkpoint 53: Checkpoint 15 (Smash Hit 3)
+* Checkpoint 54: Smash Hit KO Pack Checkpoint 12
+* Checkpoint 55: Smash Hit KO Pack Checkpoint 13
+* Checkpoint 56: Smash Hit KO Pack Checkpoint 14
+* Checkpoint 57: Smash Hit KO Pack Checkpoint 15
+* Checkpoint 58: Smash Hit KO Pack Checkpoint 16
+* Checkpoint 59: Checkpoint 21 (Smash Hit 1.5.0)
+* Checkpoint 60: Checkpoint 20 (Smash Hit 1.5.0)
+* Endless Mode
+* 2nd Endless Mode
+* 3rd Endless Mode
