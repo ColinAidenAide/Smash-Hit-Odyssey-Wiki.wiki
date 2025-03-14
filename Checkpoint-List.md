@@ -1,8 +1,8 @@
-The extra checkpoints in the game, press rate game button to play these checkpoints.
+The checkpoints in the game.
 
 * Checkpoint 0: Trailer Checkpoint
-* Checkpoint 1: Old Canyon
-* Checkpoint 2: Old Ocean
+* Checkpoint 1: Old Canyon (MegaPack)
+* Checkpoint 2: Old Ocean (MegaPack)
 * Checkpoint 3: Deathstar Checkpoint
 * Checkpoint 4: Checkpoint 2 + Old Holodeck
 * Checkpoint 5: Early Checkpoint 8 + 9
@@ -37,5 +37,19 @@ The extra checkpoints in the game, press rate game button to play these checkpoi
 * Checkpoint 34: New Beehive
 * Checkpoint 35: Old Canyon + Early Checkpoint 8 & 9
 * Checkpoint 36: Checkpoint 7 (River) Early Builds
-Checkpoint 37: Checkpoint 15 (Smash Hit 2)
-Checkpoint 38: Checkpoint 16 (Smash Hit 2)
+* Checkpoint 37: Checkpoint 15 (Smash Hit 2)
+* Checkpoint 38: Checkpoint 16 (Smash Hit 2)
+* Checkpoint 39: Checkpoint 18 (Smash Hit 2)
+* Checkpoint 40: Checkpoint 19 (Smash Hit 2)
+* Checkpoint 41: Checkpoint 20 (Smash Hit 2)
+* Checkpoint 42: Checkpoint 21 (Smash Hit 2)
+* Checkpoint 43: Checkpoint 22 (Smash Hit 2)
+* Checkpoint 44: Checkpoint 23 (Smash Hit 2)
+* Checkpoint 45: Checkpoint 24 (Smash Hit 2)
+* Checkpoint 46: Work Segments (Checkpoint 4)
+* Checkpoint 47: Work Segments (Checkpoint 5)
+* Checkpoint 48: Checkpoint 25 (Smash Hit 2)
+* Checkpoint 49: Checkpoint 26 (Smash Hit 2)
+* Checkpoint 50: Checkpoint 1 (Logan Update)
+* Checkpoint 51: Checkpoint 2 (Logan Update)
+* Checkpoint 52: Custom Hit Unlock All Checkpoint
