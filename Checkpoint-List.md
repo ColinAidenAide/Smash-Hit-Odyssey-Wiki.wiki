@@ -6,7 +6,7 @@ The checkpoints in the game.
 * Checkpoint 3: Deathstar Checkpoint
 * Checkpoint 4: Checkpoint 2 + Old Holodeck
 * Checkpoint 5: Early Checkpoint 8 + 9
-* Checkpoint 6: Endless Mode ver2
+* Checkpoint 6: Checkpoint 3 (Smash Hit)
 * Checkpoint 7: Checkpoint 6 (Smash Hit)
 * Checkpoint 8: Checkpoint 5 (Smash Hit)
 * Checkpoint 9: Zen Mode (20 Rooms)
@@ -53,3 +53,4 @@ The checkpoints in the game.
 * Checkpoint 50: Checkpoint 1 (Logan Update)
 * Checkpoint 51: Checkpoint 2 (Logan Update)
 * Checkpoint 52: Custom Hit Unlock All Checkpoint
+* Checkpoint 53: Checkpoint 15 (Smash Hit 3)
