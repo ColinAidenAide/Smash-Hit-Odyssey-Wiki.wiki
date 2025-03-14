@@ -45,4 +45,5 @@ Room 4 is highly based on Gavin's custom stages stage 3, but with the stone and 
 * A pop-up glass sheet.
 * A pop-up/down glass sheet.
 * A flying glass pane.
+* 6 pyramidal crystals and a 2-button door at the end.
 
