@@ -1,6 +1,6 @@
-Theme: Ocean
-Stages: 3
-Internal name: oceanblue
+* `Theme: Ocean`
+* `Stages: 3`
+* `Internal name: oceanblue`
 
 # Rooms
 
